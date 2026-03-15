@@ -1,6 +1,10 @@
 {
   "servers": [
     {
+      "name": "KG-SideStore",
+      "address": "https://anisette-v3-server-g65z.onrender.com"
+    },
+    {
       "name": "SideStore",
       "address": "https://ani.sidestore.io"
     },
